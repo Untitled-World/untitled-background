@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-background",
+  "kind": "unit_background",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-background/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-background/",
+  "status": "ready"
+}
